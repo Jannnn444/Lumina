@@ -1,3 +1,10 @@
+//
+//  LuminaApp.swift
+//  Lumina
+//
+//  Created by Janaaapp on 2026/5/4.
+//
+
 import SwiftUI
 
 struct DetailPanel: View {

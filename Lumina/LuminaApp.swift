@@ -2,7 +2,7 @@
 //  LuminaApp.swift
 //  Lumina
 //
-//  Created by Hualiteq International on 2026/5/4.
+//  Created by Janaaapp on 2026/5/4.
 //
 
 import SwiftUI
